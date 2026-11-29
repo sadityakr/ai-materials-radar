@@ -1,9 +1,9 @@
-# Run 2026-11-28T12:59:41Z
+# Run 2026-11-29T13:24:59Z
 
-Employers: 183. Read OK: 152. Failed: 10. Suspect zero: 1. No source: 20.
-Open postings tracked: 11546. New this run: 73. Closed this run: 136. Reopened: 6. Candidates after pre-filter: 1355.
+Employers: 183. Read OK: 154. Failed: 8. Suspect zero: 1. No source: 20.
+Open postings tracked: 11484. New this run: 20. Closed this run: 85. Reopened: 3. Candidates after pre-filter: 1353.
 
-Readers in use: generic 82, generic_render 32, eightfold 7, personio 6, greenhouse 4, ashby 4, smartrecruiters 3, oracle 3, lever 3, sitemap 2, recruitee 2, sf_csb 1, icims 1, phenom 1, zeiss 1
+Readers in use: generic 84, generic_render 32, eightfold 7, personio 6, greenhouse 4, ashby 4, smartrecruiters 3, oracle 3, lever 3, sitemap 2, recruitee 2, sf_csb 1, icims 1, phenom 1, zeiss 1
 
 | Employer | System | Status | Postings | Candidates | Note |
 |---|---|---|---|---|---|
@@ -18,12 +18,12 @@ Readers in use: generic 82, generic_render 32, eightfold 7, personio 6, greenhou
 | AMO GmbH | generic | ok | 0 |  |  |
 | ams OSRAM (ams-OSRAM AG) | generic | ok | 3 |  |  |
 | Analog Devices (Limerick wafer fab) | generic_render | ok | 20 | 2 |  |
-| Applied Materials (Santa Clara and Sunnyvale) | generic | ok | 3 | 2 |  |
+| Applied Materials (Santa Clara and Sunnyvale) | generic | ok | 3 | 3 |  |
 | ARCNL (Advanced Research Center for Nanolithography) | generic | ok | 6 | 1 |  |
 | Argonne National Laboratory (CNM, APS, Polybot, Aurora) | generic | failed |  |  | ReaderError: HTTP 403 https://www.anl.gov/ |
 | ASM International (ASM) | greenhouse | ok | 537 | 115 |  |
-| ASML | sitemap | ok | 833 | 75 |  |
-| ASML US (Wilton CT and San Jose) | sitemap | ok | 833 | 75 |  |
+| ASML | sitemap | ok | 834 | 74 |  |
+| ASML US (Wilton CT and San Jose) | sitemap | ok | 834 | 74 |  |
 | AT&S Austria Technologie & Systemtechnik AG | generic | ok | 0 |  |  |
 | Atinary Technologies | generic | ok | 0 |  |  |
 | BAM (Federal Institute for Materials Research and Testing) | generic_render | failed |  |  | Error: Page.goto: net::ERR_TIMED_OUT at https://www.bam.de/Navigation/EN/About-u |
@@ -50,7 +50,7 @@ Readers in use: generic 82, generic_render 32, eightfold 7, personio 6, greenhou
 | DIFFER (Dutch Institute for Fundamental Energy Research) | generic_render | ok | 2 |  |  |
 | DP Technology (深势科技) | generic_render | ok | 0 |  |  |
 | dsm-firmenich (Delft and Geneva data science) | generic | ok | 0 |  |  |
-| DTU CAPeX (Pioneer Center for Accelerating P2X Materials Discovery) | oracle | ok | 135 | 16 |  |
+| DTU CAPeX (Pioneer Center for Accelerating P2X Materials Discovery) | oracle | ok | 133 | 16 |  |
 | Dunia Innovations | personio | ok | 3 | 1 |  |
 | Empa (Swiss Federal Laboratories for Materials Science and Technology) | - | no_source |  |  |  |
 | Entalpic | generic_render | failed |  |  | TimeoutError: Page.goto: Timeout 60000ms exceeded.
@@ -60,7 +60,7 @@ Call log:
 | EV Group (EVG) | generic | ok | 10 | 4 |  |
 | Evonik Industries AG | generic | ok | 16 | 3 |  |
 | Ferroelectric Memory Company (FMC) | personio | ok | 3 |  |  |
-| Forschungszentrum Jülich (self-driving labs, AMANDA platform) | generic | failed |  | 3 | RetryError: HTTPSConnectionPool(host='www.fz-juelich.de', port=443): Max retries |
+| Forschungszentrum Jülich (self-driving labs, AMANDA platform) | generic | ok | 20 | 3 |  |
 | Fraunhofer ENAS | generic | ok | 0 |  |  |
 | Fraunhofer FEP | generic | ok | 0 |  |  |
 | Fraunhofer FFB (Forschungsfertigung Batteriezelle) | generic | ok | 3 |  |  |
@@ -77,7 +77,7 @@ Call log:
 | Google DeepMind (Science unit, materials) | generic_render | ok | 0 |  |  |
 | Graphenea (Graphenea Semiconductor fab) | generic | ok | 0 |  |  |
 | Helmholtz-Zentrum Berlin (HZB) | generic_render | ok | 1 |  |  |
-| Henkel AG & Co. KGaA (Adhesive Technologies R&D) | generic | ok | 4 |  |  |
+| Henkel AG & Co. KGaA (Adhesive Technologies R&D) | generic | ok | 5 | 2 |  |
 | Heraeus (Digital R&D, Heraeus Consulting & IT Solutions) | generic | ok | 0 |  |  |
 | Hikstor Technology (致真存储) | - | no_source |  |  |  |
 | Hitachi Energy Semiconductors (former ABB Semiconductors) | generic_render | ok | 3 |  |  |
@@ -128,10 +128,10 @@ Call log:
 | NIST (Gaithersburg MD and Boulder CO) | generic | ok | 70 | 40 |  |
 | Norsk Hydro (Innovation and Technology, aluminium extrusion R&D) | generic_render | ok | 8 |  |  |
 | NPL (National Physical Laboratory), Data Science and AI | generic | ok | 13 | 1 |  |
-| NVIDIA (ALCHEMI, AI for materials and chemistry) | eightfold | ok | 604 | 162 |  |
+| NVIDIA (ALCHEMI, AI for materials and chemistry) | eightfold | ok | 603 | 162 |  |
 | Onto Innovation | generic | ok | 0 |  |  |
 | Orbital Materials | ashby | ok | 9 | 1 |  |
-| Osium AI | generic_render | ok | 5 | 2 |  |
+| Osium AI | generic_render | ok | 5 | 4 |  |
 | Outokumpu (Advanced Modelling and Data Science, Tornio) | generic | ok | 1 |  |  |
 | Oxford Instruments GmbH (incl. WITec Ulm) | generic | ok | 0 |  |  |
 | Paul Scherrer Institute (PSI) incl. Park Innovaare | generic_render | ok | 0 |  |  |
@@ -154,7 +154,7 @@ Call log:
 | Saint-Gobain Research Paris | - | no_source |  |  |  |
 | Samsung Austin Semiconductor (Austin and Taylor) | workday | failed |  | 60 | RetryError: HTTPSConnectionPool(host='sec.wd3.myworkdayjobs.com', port=443): Max |
 | SandBox Semiconductor | generic_render | ok | 0 |  |  |
-| SCHOTT AG | generic | failed |  |  | RetryError: HTTPSConnectionPool(host='www.schott.com', port=443): Max retries ex |
+| SCHOTT AG | generic | ok | 3 |  |  |
 | Schrödinger (materials science) | greenhouse | ok | 37 | 23 |  |
 | SCM (Software for Chemistry and Materials) | generic | ok | 0 |  |  |
 | Seagate Technology (Bloomington and Normandale, MN) | generic_render | ok | 11 |  |  |
@@ -175,12 +175,12 @@ Call log:
 | STMicroelectronics (Agrate Brianza and Catania fabs) | generic_render | ok | 0 |  |  |
 | STMicroelectronics (Crolles and Rousset fabs) | - | no_source |  |  |  |
 | SUSS MicroTec SE | generic_render | ok | 17 | 2 |  |
-| Synopsys Denmark (QuantumATK atomic-scale modelling team) | generic | ok | 15 | 10 |  |
+| Synopsys Denmark (QuantumATK atomic-scale modelling team) | generic | ok | 15 | 5 |  |
 | Texas Instruments (Dallas, Richardson and Sherman) | oracle | ok | 927 | 219 |  |
-| Thermo Fisher Scientific, Brno (electron microscopy R&D) | phenom | ok | 3210 | 72 |  |
-| TNO (incl. Holst Centre and TNO at ASML) | generic | ok | 13 |  |  |
+| Thermo Fisher Scientific, Brno (electron microscopy R&D) | phenom | ok | 3206 | 71 |  |
+| TNO (incl. Holst Centre and TNO at ASML) | generic | ok | 13 | 1 |  |
 | Toyota Research Institute (Accelerated Materials Design and Discovery) | lever | ok | 48 | 8 |  |
-| TSMC (Intelligent Manufacturing Center) | personio | ok | 44 | 6 |  |
+| TSMC (Intelligent Manufacturing Center) | personio | ok | 42 | 6 |  |
 | Tyndall National Institute (University College Cork) | generic | ok | 5 | 5 |  |
 | Umicore (Electro-Optic Materials / Research) | generic | ok | 7 |  |  |
 | VARTA AG | generic | ok | 0 |  |  |
